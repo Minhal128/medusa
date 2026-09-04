@@ -12,4 +12,4 @@ module.exports = defineJestConfig({
     `__fixtures__/`,
     `__mocks__/`,
   ],
-})
+});

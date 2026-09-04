@@ -1,4 +1,8 @@
 import coreConfig from "tailwind"
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 /** @type {import('tailwindcss').Config} */
 module.exports = {
@@ -36,4 +40,4 @@ module.exports = {
       "bg-stripes-dark": "url('/images/bg-stripes-dark.png')",
     },
   },
-}
+};

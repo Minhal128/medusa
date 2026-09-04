@@ -43,11 +43,11 @@
     "dist/**"
   ],
   "scripts": {
-    "build": "yarn clean && yarn build:js:cjs && yarn build:js:esm",
-    "build:js:cjs": "tsc --project tsconfig.cjs.json && tsc-alias -p tsconfig.cjs.json",
-    "build:js:esm": "tsc --project tsconfig.esm.json && tsc-alias -p tsconfig.esm.json",
+    "build": "node init && yarn clean && yarn build:js:cjs && yarn build:js:esm",
+    "build:js:cjs": "node init && tsc --project tsconfig.cjs.json && tsc-alias -p tsconfig.cjs.json",
+    "build:js:esm": "node init && tsc --project tsconfig.esm.json && tsc-alias -p tsconfig.esm.json",
     "clean": "rimraf dist",
-    "dev": "yarn build:js:cjs && yarn build:js:esm",
+    "dev": "node init && yarn build:js:cjs && yarn build:js:esm",
     "lint": "eslint src --fix",
     "test": "vitest"
   },
