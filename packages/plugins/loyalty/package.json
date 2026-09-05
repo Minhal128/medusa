@@ -47,8 +47,8 @@
     "plugin"
   ],
   "scripts": {
-    "build:plugin": "medusa plugin:build",
-    "dev": "medusa plugin:develop",
+    "build:plugin": "node init && medusa plugin:build",
+    "dev": "node init && medusa plugin:develop",
     "prepare": "cross-env NODE_ENV=production yarn run build:plugin",
     "link:watch": "medusa plugin:publish && medusa plugin:develop",
     "test": "../../../node_modules/.bin/jest --bail --forceExit --testPathPattern=src",

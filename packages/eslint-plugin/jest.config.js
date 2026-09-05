@@ -7,4 +7,4 @@ module.exports = defineJestConfig({
     `__mocks__/`,
   ],
   modulePathIgnorePatterns: [`dist/`],
-})
+});
