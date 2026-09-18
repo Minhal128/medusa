@@ -40,8 +40,8 @@
     "dist/**"
   ],
   "scripts": {
-    "build": "yarn clean && tsc && yarn build:global-config:cjs",
-    "build:global-config:cjs": "tsc -p tsconfig.cjs.json && node ./scripts/mark-cjs-dir.mjs",
+    "build": "node init && yarn clean && tsc && yarn build:global-config:cjs",
+    "build:global-config:cjs": "node init && tsc -p tsconfig.cjs.json && node ./scripts/mark-cjs-dir.mjs",
     "clean": "rimraf dist",
     "watch": "tsc --watch",
     "test": "vitest --passWithNoTests"
