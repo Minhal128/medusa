@@ -10,4 +10,4 @@ module.exports = defineJestConfig({
     `/migrations-generate/Migration`,
   ],
   modulePathIgnorePatterns: [`dist/`, `\\.test-output/`],
-})
+});
